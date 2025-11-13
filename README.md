@@ -1,9 +1,9 @@
-Analiza Wypadków Drogowych w Nowym Jorku (NYC) w 2020 roku
+**Analiza Wypadków Drogowych w Nowym Jorku (NYC) w 2020 roku**
 
-O Projekcie
+**O Projekcie**
 Projekt ten zawiera wstępną eksplorację danych (EDA) dotyczących wypadków drogowych w Nowym Jorku (NYC) z 2020 roku. Głównym celem analizy było przygotowanie i wyczyszczenie zbioru danych, a następnie wyciągnięcie kluczowych wniosków na temat dynamiki zdarzeń w czasie, najczęściej występujących przyczyn i typów pojazdów biorących udział w kolizjach. Analiza obejmuje dane z pierwszych ośmiu miesięcy 2020 roku.
 
-Kluczowe Obszary Analizy
+**Kluczowe Obszary Analizy**
 W ramach projektu przeprowadzono analizy dotyczące:
 
 -Wstępnej eksploracji danych, w tym sprawdzenia duplikatów i typów danych.
